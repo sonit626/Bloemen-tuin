@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#244c3a">
+  <meta name="description" content="Een rustige, mobiele werkplek voor Border Bloemen: planten, planning en tuinnotities op één plek.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>Border Bloemen — tuinboek</title>
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#home" aria-label="Border Bloemen startpagina"><span class="brand-mark">✿</span><span><b>border bloemen</b><small>jouw tuinboek</small></span></a>
+      <div class="top-actions"><span class="season-pill"><span class="season-dot"></span><span id="season-label">tuinseizoen</span></span><button class="icon-button" id="backup-button" aria-label="Gegevens bewaren" title="Gegevens bewaren">↥</button></div>
+    </header>
+    <main id="main-content" tabindex="-1"></main>
+    <nav class="bottom-nav" aria-label="Hoofdnavigatie">
+      <a href="#home" data-nav="home"><span>⌂</span><small>Overzicht</small></a>
+      <a href="#plants" data-nav="plants"><span>❋</span><small>Planten</small></a>
+      <a href="#calendar" data-nav="calendar"><span>▦</span><small>Kalender</small></a>
+      <a href="#garden" data-nav="garden"><span>▤</span><small>Tuin</small></a>
+      <a href="#more" data-nav="more"><span>•••</span><small>Meer</small></a>
+    </nav>
+  </div>
+  <input id="import-file" type="file" accept="application/json,.json" hidden>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>

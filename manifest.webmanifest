@@ -1,0 +1,11 @@
+{
+  "name": "Border Bloemen — tuinboek",
+  "short_name": "Tuinboek",
+  "description": "Mobiel tuinbeheer voor Border Bloemen",
+  "lang": "nl-BE",
+  "start_url": "./#home",
+  "display": "standalone",
+  "background_color": "#f6f7f1",
+  "theme_color": "#244c3a",
+  "icons": [{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
