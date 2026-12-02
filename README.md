@@ -6,6 +6,8 @@ Een mobiele, installeerbare webapp voor Border Bloemen. De eerste versie gebruik
 
 - Dashboard met aantallen en snelle toegang
 - Plantenbibliotheek met zoeken, filters en detailfiches
+- Twaalf meegeleverde plantenpaspoortafbeeldingen, geopend vanaf de detailfiche
+- Gestileerd plantenpaspoort met kenmerken, verzorging en bronvermelding
 - Seizoenskalender met maandideeën en eigen taken
 - Voorraad voor zaden en bollen
 - Leeg 8 × 6 borderplan waarin je een plant aan een vak koppelt
@@ -17,7 +19,7 @@ Een mobiele, installeerbare webapp voor Border Bloemen. De eerste versie gebruik
 
 ## Gegevens uit de projectchats
 
-De startbibliotheek bevat planten die in de projectchats en de Plantenbibliotheek-chat zijn genoemd. De beschikbare onepagers voor Allium en goudsbloem zijn gedeeltelijk verwerkt. De Allium-fiche is algemeen en moet voor ‘Globemaster’ nog aan cultivarspecifieke informatie worden getoetst. Andere planten tonen hun chatbron en blijven verder leeg totdat hun fiches worden overgenomen.
+De startbibliotheek bevat planten die in de projectchats en de Plantenbibliotheek-chat zijn genoemd. De meegeleverde onepager-afbeeldingen zijn gebundeld in `assets/plants/` en openen vanaf de detailfiche op volledige grootte. Zo blijven ze ook beschikbaar op een gepubliceerde site. Waar mogelijk staat daarnaast een gestileerde samenvatting met kenmerken, verzorging en bron. De Allium-fiche is algemeen en moet voor ‘Globemaster’ nog aan cultivarspecifieke informatie worden getoetst. Hydrangea ‘Wims Red’, sneeuwklokje en blauwe druifjes komen alleen uit aangeleverde onepagers; ze zijn niet bevestigd als eigen planten.
 
 De Borderplanten Logboek-chat bevestigt onder meer de aanwezigheid van gladiolen, Echinacea, Coreopsis, Rudbeckia en Salvia. De gebruiker meldde dat de border goed draineert en dat er geen plassen blijven staan. Deze notities worden in de app als chatinformatie getoond.
 
@@ -45,6 +47,7 @@ Gegevens staan in `localStorage` van de huidige browser en synchroniseren niet t
 - `index.html`: appstructuur en navigatie
 - `styles.css`: responsieve mobiele en desktopstijl
 - `app.js`: schermen, startinhoud, formulieren en gegevensopslag
+- `assets/plants/`: aangeleverde plantenpaspoortafbeeldingen
 - `manifest.webmanifest`, `sw.js`, `icon.svg`: installatie, offline shell en icoon
 
 De startinhoud en persoonlijke invoer zijn gescheiden van externe diensten. Foto's worden in deze versie niet geüpload; een bestandsnaam of beschrijving kan als tekst worden opgeslagen. Synchronisatie tussen apparaten vraagt later een backend of gekozen opslagdienst.
